@@ -108,7 +108,7 @@ MODE = "IF"             # "IF" = IF-tACS,  "IS" = IS-tDCS
 amp = 1.0               # mA  <-- SWEEP this to find threshold
 
 if MODE == "IF":
-    f1, f2 = 2000.0, 2010.0                     # Hz, envelope = f2-f1 = 10 Hz
+    f1, f2 = 2000.0, 2010.0                     # Hz, envelope = f2-f1 = 10 Hz 2000 2010
     IA = amp * np.sin(2 * np.pi * f1 * t / 1000.0)
     IB = amp * np.sin(2 * np.pi * f2 * t / 1000.0)
 else:                                            # IS-tDCS: interleaved pulses
